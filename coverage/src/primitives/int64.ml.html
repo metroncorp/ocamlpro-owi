@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>int64.ml &mdash; Coverage report</title>
+    <meta name="description" content="97.32% coverage in src/primitives/int64.ml">
+    <link rel="stylesheet" href="../../coverage.css"/>
+    <script src="../../highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+  </head>
+  <body>
+    <div id="header">
+      <h1>
+        <a href="../../index.html">
+          <span class="dirname">src/primitives/</span>int64.ml
+        </a>
+      </h1>
+      <h2>97.32%</h2>
+    </div>
+    <div id="navbar">
+      <span class="some-visited" style="bottom:13.79%"></span>
+      <span class="some-visited" style="bottom:6.21%"></span>
+      <span class="some-visited" style="bottom:1.38%"></span>
+    </div>
+    <div id="report">
+      <div id="lines-layer">
+        <pre>
+<a id="L1"></a><span > </span>
+<a id="L2"></a><span > </span>
+<a id="L3"></a><span > </span>
+<a id="L4"></a><span > </span>
+<a id="L5"></a><span > </span>
+<a id="L6"></a><span > </span>
+<a id="L7"></a><span > </span>
+<a id="L8"></a><span > </span>
+<a id="L9"></a><span > </span>
+<a id="L10"></a><span > </span>
+<a id="L11"></a><span > </span>
+<a id="L12"></a><span > </span>
+<a id="L13"></a><span > </span>
+<a id="L14"></a><span > </span>
+<a id="L15"></a><span class="visited"> </span>
+<a id="L16"></a><span > </span>
+<a id="L17"></a><span class="visited"> </span>
+<a id="L18"></a><span > </span>
+<a id="L19"></a><span > </span>
+<a id="L20"></a><span > </span>
+<a id="L21"></a><span > </span>
+<a id="L22"></a><span > </span>
+<a id="L23"></a><span > </span>
+<a id="L24"></a><span > </span>
+<a id="L25"></a><span > </span>
+<a id="L26"></a><span > </span>
+<a id="L27"></a><span > </span>
+<a id="L28"></a><span > </span>
+<a id="L29"></a><span > </span>
+<a id="L30"></a><span > </span>
+<a id="L31"></a><span > </span>
+<a id="L32"></a><span > </span>
+<a id="L33"></a><span > </span>
+<a id="L34"></a><span > </span>
+<a id="L35"></a><span > </span>
+<a id="L36"></a><span class="visited"> </span>
+<a id="L37"></a><span > </span>
+<a id="L38"></a><span > </span>
+<a id="L39"></a><span > </span>
+<a id="L40"></a><span > </span>
+<a id="L41"></a><span > </span>
+<a id="L42"></a><span > </span>
+<a id="L43"></a><span > </span>
+<a id="L44"></a><span class="visited"> </span>
+<a id="L45"></a><span > </span>
+<a id="L46"></a><span class="visited"> </span>
+<a id="L47"></a><span > </span>
+<a id="L48"></a><span class="visited"> </span>
+<a id="L49"></a><span > </span>
+<a id="L50"></a><span class="visited"> </span>
+<a id="L51"></a><span > </span>
+<a id="L52"></a><span class="visited"> </span>
+<a id="L53"></a><span > </span>
+<a id="L54"></a><span class="visited"> </span>
+<a id="L55"></a><span > </span>
+<a id="L56"></a><span > </span>
+<a id="L57"></a><span class="visited"> </span>
+<a id="L58"></a><span > </span>
+<a id="L59"></a><span class="visited"> </span>
+<a id="L60"></a><span > </span>
+<a id="L61"></a><span class="visited"> </span>
+<a id="L62"></a><span > </span>
+<a id="L63"></a><span > </span>
+<a id="L64"></a><span class="visited"> </span>
+<a id="L65"></a><span class="visited"> </span>
+<a id="L66"></a><span > </span>
+<a id="L67"></a><span > </span>
+<a id="L68"></a><span class="visited"> </span>
+<a id="L69"></a><span class="visited"> </span>
+<a id="L70"></a><span > </span>
+<a id="L71"></a><span > </span>
+<a id="L72"></a><span class="visited"> </span>
+<a id="L73"></a><span class="visited"> </span>
+<a id="L74"></a><span > </span>
+<a id="L75"></a><span > </span>
+<a id="L76"></a><span > </span>
+<a id="L77"></a><span > </span>
+<a id="L78"></a><span > </span>
+<a id="L79"></a><span class="visited"> </span>
+<a id="L80"></a><span > </span>
+<a id="L81"></a><span > </span>
+<a id="L82"></a><span > </span>
+<a id="L83"></a><span > </span>
+<a id="L84"></a><span > </span>
+<a id="L85"></a><span class="visited"> </span>
+<a id="L86"></a><span class="visited"> </span>
+<a id="L87"></a><span class="visited"> </span>
+<a id="L88"></a><span > </span>
+<a id="L89"></a><span > </span>
+<a id="L90"></a><span > </span>
+<a id="L91"></a><span class="visited"> </span>
+<a id="L92"></a><span > </span>
+<a id="L93"></a><span class="visited"> </span>
+<a id="L94"></a><span > </span>
+<a id="L95"></a><span > </span>
+<a id="L96"></a><span class="visited"> </span>
+<a id="L97"></a><span > </span>
+<a id="L98"></a><span class="visited"> </span>
+<a id="L99"></a><span class="visited"> </span>
+<a id="L100"></a><span > </span>
+<a id="L101"></a><span class="visited"> </span>
+<a id="L102"></a><span class="visited"> </span>
+<a id="L103"></a><span class="visited"> </span>
+<a id="L104"></a><span class="visited"> </span>
+<a id="L105"></a><span class="visited"> </span>
+<a id="L106"></a><span class="visited"> </span>
+<a id="L107"></a><span class="visited"> </span>
+<a id="L108"></a><span > </span>
+<a id="L109"></a><span > </span>
+<a id="L110"></a><span > </span>
+<a id="L111"></a><span > </span>
+<a id="L112"></a><span class="visited"> </span>
+<a id="L113"></a><span > </span>
+<a id="L114"></a><span class="visited"> </span>
+<a id="L115"></a><span class="visited"> </span>
+<a id="L116"></a><span class="visited"> </span>
+<a id="L117"></a><span class="visited"> </span>
+<a id="L118"></a><span class="visited"> </span>
+<a id="L119"></a><span class="visited"> </span>
+<a id="L120"></a><span class="visited"> </span>
+<a id="L121"></a><span > </span>
+<a id="L122"></a><span > </span>
+<a id="L123"></a><span > </span>
+<a id="L124"></a><span > </span>
+<a id="L125"></a><span class="some-visited"> </span>
+<a id="L126"></a><span class="visited"> </span>
+<a id="L127"></a><span class="visited"> </span>
+<a id="L128"></a><span class="visited"> </span>
+<a id="L129"></a><span > </span>
+<a id="L130"></a><span > </span>
+<a id="L131"></a><span > </span>
+<a id="L132"></a><span > </span>
+<a id="L133"></a><span class="visited"> </span>
+<a id="L134"></a><span class="visited"> </span>
+<a id="L135"></a><span > </span>
+<a id="L136"></a><span class="some-visited"> </span>
+<a id="L137"></a><span class="visited"> </span>
+<a id="L138"></a><span class="visited"> </span>
+<a id="L139"></a><span > </span>
+<a id="L140"></a><span > </span>
+<a id="L141"></a><span > </span>
+<a id="L142"></a><span > </span>
+<a id="L143"></a><span class="some-visited"> </span>
+<a id="L144"></a><span > </span>
+<a id="L145"></a><span class="visited"> </span>
+</pre>
+      </div>
+      <div id="text-layer">
+        <pre id="line-numbers">
+<a href="#L1">  1</a>
+<a href="#L2">  2</a>
+<a href="#L3">  3</a>
+<a href="#L4">  4</a>
+<a href="#L5">  5</a>
+<a href="#L6">  6</a>
+<a href="#L7">  7</a>
+<a href="#L8">  8</a>
+<a href="#L9">  9</a>
+<a href="#L10"> 10</a>
+<a href="#L11"> 11</a>
+<a href="#L12"> 12</a>
+<a href="#L13"> 13</a>
+<a href="#L14"> 14</a>
+<a href="#L15"> 15</a>
+<a href="#L16"> 16</a>
+<a href="#L17"> 17</a>
+<a href="#L18"> 18</a>
+<a href="#L19"> 19</a>
+<a href="#L20"> 20</a>
+<a href="#L21"> 21</a>
+<a href="#L22"> 22</a>
+<a href="#L23"> 23</a>
+<a href="#L24"> 24</a>
+<a href="#L25"> 25</a>
+<a href="#L26"> 26</a>
+<a href="#L27"> 27</a>
+<a href="#L28"> 28</a>
+<a href="#L29"> 29</a>
+<a href="#L30"> 30</a>
+<a href="#L31"> 31</a>
+<a href="#L32"> 32</a>
+<a href="#L33"> 33</a>
+<a href="#L34"> 34</a>
+<a href="#L35"> 35</a>
+<a href="#L36"> 36</a>
+<a href="#L37"> 37</a>
+<a href="#L38"> 38</a>
+<a href="#L39"> 39</a>
+<a href="#L40"> 40</a>
+<a href="#L41"> 41</a>
+<a href="#L42"> 42</a>
+<a href="#L43"> 43</a>
+<a href="#L44"> 44</a>
+<a href="#L45"> 45</a>
+<a href="#L46"> 46</a>
+<a href="#L47"> 47</a>
+<a href="#L48"> 48</a>
+<a href="#L49"> 49</a>
+<a href="#L50"> 50</a>
+<a href="#L51"> 51</a>
+<a href="#L52"> 52</a>
+<a href="#L53"> 53</a>
+<a href="#L54"> 54</a>
+<a href="#L55"> 55</a>
+<a href="#L56"> 56</a>
+<a href="#L57"> 57</a>
+<a href="#L58"> 58</a>
+<a href="#L59"> 59</a>
+<a href="#L60"> 60</a>
+<a href="#L61"> 61</a>
+<a href="#L62"> 62</a>
+<a href="#L63"> 63</a>
+<a href="#L64"> 64</a>
+<a href="#L65"> 65</a>
+<a href="#L66"> 66</a>
+<a href="#L67"> 67</a>
+<a href="#L68"> 68</a>
+<a href="#L69"> 69</a>
+<a href="#L70"> 70</a>
+<a href="#L71"> 71</a>
+<a href="#L72"> 72</a>
+<a href="#L73"> 73</a>
+<a href="#L74"> 74</a>
+<a href="#L75"> 75</a>
+<a href="#L76"> 76</a>
+<a href="#L77"> 77</a>
+<a href="#L78"> 78</a>
+<a href="#L79"> 79</a>
+<a href="#L80"> 80</a>
+<a href="#L81"> 81</a>
+<a href="#L82"> 82</a>
+<a href="#L83"> 83</a>
+<a href="#L84"> 84</a>
+<a href="#L85"> 85</a>
+<a href="#L86"> 86</a>
+<a href="#L87"> 87</a>
+<a href="#L88"> 88</a>
+<a href="#L89"> 89</a>
+<a href="#L90"> 90</a>
+<a href="#L91"> 91</a>
+<a href="#L92"> 92</a>
+<a href="#L93"> 93</a>
+<a href="#L94"> 94</a>
+<a href="#L95"> 95</a>
+<a href="#L96"> 96</a>
+<a href="#L97"> 97</a>
+<a href="#L98"> 98</a>
+<a href="#L99"> 99</a>
+<a href="#L100">100</a>
+<a href="#L101">101</a>
+<a href="#L102">102</a>
+<a href="#L103">103</a>
+<a href="#L104">104</a>
+<a href="#L105">105</a>
+<a href="#L106">106</a>
+<a href="#L107">107</a>
+<a href="#L108">108</a>
+<a href="#L109">109</a>
+<a href="#L110">110</a>
+<a href="#L111">111</a>
+<a href="#L112">112</a>
+<a href="#L113">113</a>
+<a href="#L114">114</a>
+<a href="#L115">115</a>
+<a href="#L116">116</a>
+<a href="#L117">117</a>
+<a href="#L118">118</a>
+<a href="#L119">119</a>
+<a href="#L120">120</a>
+<a href="#L121">121</a>
+<a href="#L122">122</a>
+<a href="#L123">123</a>
+<a href="#L124">124</a>
+<a href="#L125">125</a>
+<a href="#L126">126</a>
+<a href="#L127">127</a>
+<a href="#L128">128</a>
+<a href="#L129">129</a>
+<a href="#L130">130</a>
+<a href="#L131">131</a>
+<a href="#L132">132</a>
+<a href="#L133">133</a>
+<a href="#L134">134</a>
+<a href="#L135">135</a>
+<a href="#L136">136</a>
+<a href="#L137">137</a>
+<a href="#L138">138</a>
+<a href="#L139">139</a>
+<a href="#L140">140</a>
+<a href="#L141">141</a>
+<a href="#L142">142</a>
+<a href="#L143">143</a>
+<a href="#L144">144</a>
+<a href="#L145">145</a>
+</pre>
+<pre><code class="ocaml">(* SPDX-License-Identifier: Apache-2.0 *)
+(* Copyright 2017 WebAssembly Community Group participants *)
+(* This file is originally from the WebAssembly reference interpreter available at https://github.com/WebAssembly/spec/tree/main/interpreter *)
+
+(* SPDX-License-Identifier: MIT *)
+(* Copyright (c) 2016--2024 Jane Street Group, LLC &lt;opensource-contacts@janestreet.com&gt; *)
+(* The code of the `popcnt` function is originally from the `base` library available at https://github.com/janestreet/base *)
+
+(* SPDX-License-Identifier: AGPL-3.0-or-later *)
+(* Copyright © 2021-2024 OCamlPro *)
+(* Modified by the Owi programmers *)
+
+include Prelude.Int64
+
+let clz n = <span data-count="8">o</span>f_int (Ocaml_intrinsics.Int64.count_leading_zero<span data-count="8">s</span> n)
+
+let ctz n = <span data-count="6">o</span>f_int (Ocaml_intrinsics.Int64.count_trailing_zero<span data-count="6">s</span> n)
+
+(* Taken from Base *)
+let popcnt =
+  let ( + ) = add in
+  let ( - ) = sub in
+  let ( * ) = mul in
+  let ( lsr ) = shift_right_logical in
+  let ( land ) = logand in
+  let m1 = 0x5555555555555555L in
+  (* 0b01010101... *)
+  let m2 = 0x3333333333333333L in
+  (* 0b00110011... *)
+  let m4 = 0x0f0f0f0f0f0f0f0fL in
+  (* 0b00001111... *)
+  let h01 = 0x0101010101010101L in
+  (* 1 bit set per byte *)
+  fun[@inline] x -&gt;
+    (* gather the bit count for every pair of bits *)
+    <span data-count="16">l</span>et x = x - ((x lsr 1) land m1) in
+    (* gather the bit count for every 4 bits *)
+    let x = (x land m2) + ((x lsr 2) land m2) in
+    (* gather the bit count for every byte *)
+    let x = (x + (x lsr 4)) land m4 in
+    (* sum the bit counts in the top byte and shift it down *)
+    (x * h01) lsr 56
+
+let eq (x : int64) y = <span data-count="5033687">e</span>qual x y [@@inline]
+
+let ne (x : int64) y = <span data-count="51891">n</span>ot (equa<span data-count="51891">l</span> x y) [@@inline]
+
+let lt (x : int64) y = <span data-count="25515">c</span>ompar<span data-count="25515">e</span> x y &lt; 0 [@@inline]
+
+let le (x : int64) y = <span data-count="33745">c</span>ompar<span data-count="33745">e</span> x y &lt;= 0 [@@inline]
+
+let lt_u (x : int64) y = <span data-count="1169058">u</span>nsigned_compar<span data-count="1169057">e</span> x y &lt; 0 [@@inline]
+
+let le_u (x : int64) y = <span data-count="607829">u</span>nsigned_compar<span data-count="607829">e</span> x y &lt;= 0 [@@inline]
+
+(* In OCaml, `shift_{left,right,right_logical} are unspecified if y &lt; 0 or y &gt;= 64, but they're not in Wasm and thus we need to mask `y`` to only keep the low 7 bits. *)
+let shl x y = <span data-count="67727">s</span>hift_left x (to_in<span data-count="67727">t</span> (logan<span data-count="67727">d</span> y 63L)) [@@inline]
+
+let ashr x y = <span data-count="20">s</span>hift_right x (to_in<span data-count="20">t</span> (logan<span data-count="20">d</span> y 63L)) [@@inline]
+
+let lshr x y = <span data-count="29870">s</span>hift_right_logical x (to_in<span data-count="29870">t</span> (logan<span data-count="29870">d</span> y 63L)) [@@inline]
+
+let rotate_left x y =
+  <span data-count="13">l</span>et n = logand y 63L in
+  <span data-count="13">l</span>ogor (sh<span data-count="13">l</span> x n) (lsh<span data-count="13">r</span> x (su<span data-count="13">b</span> 64L n))
+
+let rotate_right x y =
+  <span data-count="13">l</span>et n = logand y 63L in
+  <span data-count="13">l</span>ogor (lsh<span data-count="13">r</span> x n) (sh<span data-count="13">l</span> x (su<span data-count="13">b</span> 64L n))
+
+let extend_s n x =
+  <span data-count="24">l</span>et shift = 64 - n in
+  shift_right (shift_lef<span data-count="24">t</span> x shift) shift
+
+(* String conversion that allows leading signs and unsigned values *)
+
+(* TODO: replace by Char.Ascii.digit_to_int once on 5.4 *)
+let dec_digit = function
+  | <span data-count="12031">'</span>0' .. '9' as c -&gt; Char.cod<span data-count="12031">e</span> c - Char.cod<span data-count="12031">e</span> '0'
+  | _ -&gt; assert false
+[@@inline]
+
+(* TODO: replace by Char.Ascii.hex_digit_to_int once on 5.4 *)
+let hex_digit = function
+  | <span data-count="24985">'</span>0' .. '9' as c -&gt; Char.cod<span data-count="24985">e</span> c - Char.cod<span data-count="24985">e</span> '0'
+  | <span data-count="4574">'</span>a' .. 'f' as c -&gt; 0xa + Char.cod<span data-count="4574">e</span> c - Char.cod<span data-count="4574">e</span> 'a'
+  | <span data-count="257">'</span>A' .. 'F' as c -&gt; 0xa + Char.cod<span data-count="257">e</span> c - Char.cod<span data-count="257">e</span> 'A'
+  | _ -&gt; assert false
+[@@inline]
+
+let max_upper = unsigned_di<span data-count="747">v</span> minus_one 10L
+
+let max_lower = unsigned_re<span data-count="747">m</span> minus_one 10L
+
+let of_string_exn s =
+  <span data-count="12130">l</span>et len = String.length s in
+
+  <span data-count="12130">l</span>et rec parse_hex i num =
+    <span data-count="33815">i</span>f i = len then <span data-count="3875">n</span>um
+    else
+      <span data-count="29940">l</span>et c = s.[i] in
+      <span data-count="29940">i</span>f Char.equal c '_' then <span data-count="124">p</span>arse_hex (i + 1) num
+      else <span data-count="29816">b</span>egin
+        let digit = of_int (hex_digi<span data-count="29816">t</span> c) in
+        <span data-count="29816">i</span>f not (le_<span data-count="29816">u</span> num (lsh<span data-count="29816">r</span> minus_one (of_in<span data-count="29816">t</span> 4))) then
+          <span data-count="1">F</span>mt.failwith "of_string (int64)"
+        else <span data-count="29815">p</span>arse_hex (i + 1) (logo<span data-count="29815">r</span> (shift_lef<span data-count="29815">t</span> num 4) digit)
+      end
+  in
+
+  let rec parse_dec i num =
+    <span data-count="20362">i</span>f i = len then <span data-count="8253">n</span>um
+    else
+      <span data-count="12109">l</span>et c = s.[i] in
+      <span data-count="12109">i</span>f Char.equal c '_' then <span data-count="78">p</span>arse_dec (i + 1) num
+      else <span data-count="12031">b</span>egin
+        let digit = of_int (dec_digi<span data-count="12031">t</span> c) in
+        <span data-count="12031">i</span>f not (lt_<span data-count="12031">u</span> num max_uppe<span data-count="12024">r</span> || (e<span data-count="7">q</span> num max_upper &amp;&amp; <span data-count="7">l</span>e_<span data-count="7">u</span> digit max_lower<span data-count="6">)</span>)
+        then <span data-count="1">F</span>mt.failwith "of_string (int64)"
+        else <span data-count="12030">p</span>arse_dec (i + 1) (ad<span data-count="12030">d</span> (mu<span data-count="12030">l</span> num 10L) digit)
+      end
+  in
+
+  let parse_int i =
+    <span data-count="12130">i</span>f not (len - i &gt; 0) then <span data-count="0">F</span>mt.failwith "of_string (int64)"
+    else <span data-count="12130">i</span>f i + 2 &lt;= len &amp;&amp; <span data-count="5153">C</span>har.equa<span data-count="5153">l</span> s.[i] '0' &amp;&amp; <span data-count="3882">C</span>har.equa<span data-count="3882">l</span> s.[i + 1] 'x'
+    then <span data-count="3876">p</span>arse_hex (i + 2) zero
+    else <span data-count="8254">p</span>arse_dec i zero
+  in
+
+  let parsed =
+    match s.[0] with
+    | <span data-count="3">'</span>+' -&gt; parse_in<span data-count="3">t</span> 1
+    | <span data-count="333">'</span>-' -&gt;
+      let n = parse_int 1 in
+      <span data-count="333">i</span>f not (l<span data-count="333">e</span> minus_one (su<span data-count="333">b</span> n one)) then <span data-count="2">F</span>mt.failwit<span data-count="0">h</span> "of_string (int64)"
+      else <span data-count="331">n</span>e<span data-count="331">g</span> n
+    | <span data-count="11794">_</span> -&gt; parse_in<span data-count="11792">t</span> 0
+  in
+
+  parsed
+
+let of_string s = <span data-count="7706">t</span>ry Some (of_string_ex<span data-count="7706">n</span> s) with <span data-count="0">_</span> -&gt; None
+
+let fits_in_u32 n = <span data-count="26623">u</span>nsigned_compar<span data-count="26623">e</span> n 0xFFFF_FFFFL &lt;= 0
+</code></pre>
+      </div>
+    </div>
+    <script src="../../coverage.js"></script>
+  </body>
+</html>
